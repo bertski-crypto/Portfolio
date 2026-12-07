@@ -21,6 +21,7 @@
 @import './styles/components/footer.css';
 @import './styles/components/star-border-buttons.css';
 @import './styles/components/circular-carousel-sections.css';
+@import './styles/components/scroll-snap.css';
 
 /* ==========================================================================
    SITE SHELL
@@ -35,6 +36,12 @@
 /* Section wrapper */
 .section-wrap {
   padding: 0 var(--sp-4);
+}
+
+@media (max-width: 480px) {
+  .section-wrap {
+    padding: 0 var(--sp-3);
+  }
 }
 
 /* Every section's inner grid is centred and width-capped so wide viewports

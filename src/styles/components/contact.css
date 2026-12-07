@@ -204,3 +204,9 @@
 }
 
 .form-success svg { flex-shrink: 0; }
+
+@media (max-width: 600px) {
+  .contact-form-card { padding: var(--sp-4); }
+  .contact-info { padding: var(--sp-4); }
+  .form-row { grid-template-columns: 1fr; }
+}

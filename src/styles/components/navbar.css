@@ -136,6 +136,9 @@
   top: 100%;
   left: 0;
   right: 0;
+  max-height: calc(100dvh - var(--nav-h, 68px));
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
   padding: var(--sp-3) var(--sp-4) var(--sp-4);
   background: color-mix(in srgb, var(--bg) 96%, transparent);
   backdrop-filter: blur(24px);

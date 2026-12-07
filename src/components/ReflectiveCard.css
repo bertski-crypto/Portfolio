@@ -294,3 +294,18 @@
   opacity: 0;
   pointer-events: none;
 }
+
+@media (max-width: 480px) {
+  .reflective-card.has-avatar .reflective-card__name {
+    font-size: clamp(20px, 5.5vw, 24px);
+  }
+  .reflective-card.has-avatar .reflective-card__role {
+    font-size: 11px;
+  }
+  .reflective-card.has-avatar .reflective-card__identity {
+    padding: 10px 12px;
+  }
+  .reflective-card.has-avatar .reflective-card__id .reflective-card__value {
+    font-size: 12px;
+  }
+}

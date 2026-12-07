@@ -68,6 +68,16 @@
   .skill-card-slot--wide { grid-column: span 1; }
 }
 
+@media (max-width: 480px) {
+  .skills-loop-strip {
+    margin: var(--sp-2) auto var(--sp-4);
+  }
+  .skills-loop-strip .logoloop {
+    --logoloop-gap: 36px !important;
+    --logoloop-logoHeight: 34px !important;
+  }
+}
+
 /* ---------- card surface ---------- */
 .skill-category {
   padding: var(--sp-5);

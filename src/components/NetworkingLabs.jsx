@@ -17,6 +17,7 @@ import { buildLabCarouselItems } from '../data/carouselCovers';
 import CircularCarousel from './CircularCarousel';
 import StarBorder from './StarBorder';
 import usePortfolioTheme from '../utils/usePortfolioTheme';
+import { useCarouselCardWidth } from '../utils/useCarouselCardWidth';
 import {
   Reveal,
   SectionHeader,
@@ -253,6 +254,7 @@ function LabModal({ labId, onClose, theme }) {
 /* ------------------------------------------------------------------ */
 export default function NetworkingLabs() {
   const theme = usePortfolioTheme();
+  const carouselCardWidth = useCarouselCardWidth(540);
   const [selectedLab, setSelectedLab] = useState(null);
   const carouselItems = useMemo(() => buildLabCarouselItems(networkingLabs), []);
   const fadeColor = theme === 'light' ? '#eef1f6' : '#07090c';
@@ -284,7 +286,7 @@ export default function NetworkingLabs() {
             preset="cylinder"
             intro="rise"
             autoplay={selectedLab ? 'off' : 'drift'}
-            cardWidth={540}
+            cardWidth={carouselCardWidth}
             aspectRatio={1.5}
             gap={24}
             speed={8}

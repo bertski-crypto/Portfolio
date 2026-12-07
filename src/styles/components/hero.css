@@ -371,6 +371,13 @@
 
   .hero-container { gap: var(--sp-4); }
 
+  .hero-network { display: none; }
+
+  .hero-stage {
+    gap: 0;
+    justify-content: center;
+  }
+
   .hero-title { font-size: clamp(40px, 9vw, 56px); line-height: 0.98; }
 
   .hero-professional-title { font-size: 18px; }
@@ -386,6 +393,11 @@
   .hero { padding: calc(var(--nav-h) + var(--sp-4)) var(--sp-3) var(--sp-5); }
 
   .hero-container { gap: var(--sp-4); padding: 0 var(--sp-3); }
+
+  .hero-reflective-card {
+    --rc-width: min(300px, 86vw) !important;
+    --rc-height: calc(min(300px, 86vw) * (500 / 350)) !important;
+  }
 
   .hero-title { font-size: clamp(36px, 12vw, 48px); }
 

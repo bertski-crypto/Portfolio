@@ -435,6 +435,7 @@
 }
 
 @media (max-width: 480px) {
-  .modal-content { padding: var(--sp-4); }
+  .modal-overlay { padding: var(--sp-2); }
+  .modal-content { padding: var(--sp-4); border-radius: var(--r-lg); }
   .modal-footer .btn { flex: 1; }
 }

@@ -15,6 +15,7 @@ import { buildProjectCarouselItems } from '../data/carouselCovers';
 import StarBorder from './StarBorder';
 import CircularCarousel from './CircularCarousel';
 import usePortfolioTheme from '../utils/usePortfolioTheme';
+import { useCarouselCardWidth } from '../utils/useCarouselCardWidth';
 import {
   Reveal,
   SectionHeader,
@@ -249,6 +250,7 @@ function ProjectModal({ projectId, onClose, theme }) {
 /* ================================================================== */
 export default function Projects() {
   const theme = usePortfolioTheme();
+  const carouselCardWidth = useCarouselCardWidth(560);
   const [selectedProject, setSelectedProject] = useState(null);
 
   const featured = useMemo(() => getFeaturedProjects(), []);
@@ -280,7 +282,7 @@ export default function Projects() {
             preset="cylinder"
             intro="rise"
             autoplay={selectedProject ? 'off' : 'drift'}
-            cardWidth={560}
+            cardWidth={carouselCardWidth}
             aspectRatio={1.5}
             gap={26}
             speed={9}
